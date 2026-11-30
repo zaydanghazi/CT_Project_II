@@ -9,11 +9,6 @@ def fpm(x): #function 1
     else:
         print("fingerprint doesnt match, please try again")
     return()
-    
-for i in range (1, 4):
-    a=input("input fingerprint attempt " + str(i) + ": ")
-    fpm(a)
-    
 
 def pwm(x): #function
     if pw_input==str(pw):
@@ -22,7 +17,11 @@ def pwm(x): #function
     elif i<3:
         print("try again")
     return()
-
+    
+for i in range (1, 4):
+    a=input("input fingerprint attempt " + str(i) + ": ")
+    fpm(a)
+    
 for i in range (1, 4):
     pw="123456"
     pw_input=str(input("input password: "))
